@@ -1,0 +1,11 @@
+name: NexusOptimizador
+version: 1.0
+main: com.servidor.optimizador.NexusOptimizador
+api-version: '1.21'
+softdepend: [Geyser-Spigot, floodgate]
+commands:
+  optserver:
+    description: Ejecuta una limpieza y optimización inmediata del servidor
+    usage: /optserver
+    permission: nexusopt.admin
+    
